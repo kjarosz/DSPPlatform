@@ -48,6 +48,48 @@
 		)
 	)
 	(sheet
+		(at 55.88 63.5)
+		(size 25.4 19.05)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "a4903a6d-3e7a-4c44-aec9-2a339869829c")
+		(property "Sheetname" "Power Supply"
+			(at 55.88 62.7884 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "power_supply.kicad_sch"
+			(at 55.88 83.1346 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "DSPPlatform"
+				(path "/3f9d4524-898d-4f9d-8f35-fdaa8312b477"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
 		(at 113.665 63.5)
 		(size 27.305 19.05)
 		(exclude_from_sim no)

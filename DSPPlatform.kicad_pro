@@ -533,12 +533,16 @@
       "Root"
     ],
     [
+      "9a010784-d5ff-4f05-a908-aeaf4ea49bbb",
+      "Input and Output"
+    ],
+    [
       "eeb107b8-a95e-49ea-ad5e-1f3b2bdc6de0",
       "ICs"
     ],
     [
-      "9a010784-d5ff-4f05-a908-aeaf4ea49bbb",
-      "Input and Output"
+      "a4903a6d-3e7a-4c44-aec9-2a339869829c",
+      "Power Supply"
     ]
   ],
   "text_variables": {}

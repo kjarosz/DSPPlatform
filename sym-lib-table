@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "customer_regulators")(type "KiCad")(uri "${KIPRJMOD}/customer_regulators.kicad_sym")(options "")(descr ""))
+)

@@ -5,9 +5,49 @@
 	(uuid "3f9d4524-898d-4f9d-8f35-fdaa8312b477")
 	(paper "A4")
 	(lib_symbols)
+	(wire
+		(pts
+			(xy 147.32 107.95) (xy 116.84 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "37fe4f35-10c1-4621-9a41-a233376722d5")
+	)
+	(wire
+		(pts
+			(xy 147.32 104.14) (xy 116.84 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a6c6e311-1764-46dd-af1e-993bbad29dbf")
+	)
+	(wire
+		(pts
+			(xy 116.84 101.6) (xy 147.32 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c282e8bc-4ee2-439b-a60c-d6b6554043d0")
+	)
+	(wire
+		(pts
+			(xy 147.32 110.49) (xy 116.84 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fc02223d-2404-4204-ad91-07147710868d")
+	)
 	(sheet
-		(at 170.815 62.865)
-		(size 25.4 17.78)
+		(at 147.32 96.52)
+		(size 24.765 18.415)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -22,7 +62,7 @@
 		)
 		(uuid "9a010784-d5ff-4f05-a908-aeaf4ea49bbb")
 		(property "Sheetname" "Input and Output"
-			(at 170.815 62.1534 0)
+			(at 147.32 95.8084 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -31,12 +71,52 @@
 			)
 		)
 		(property "Sheetfile" "input_output.kicad_sch"
-			(at 170.815 81.2296 0)
+			(at 147.32 115.5196 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(pin "LEFT_LOM" input
+			(at 147.32 101.6 180)
+			(uuid "bd9d8b1a-682b-49e3-bff8-d1e96060ea07")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LEFT_LOP" input
+			(at 147.32 104.14 180)
+			(uuid "079bbf3a-1491-40ac-b457-41dd06564fc3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LINE1M" output
+			(at 147.32 107.95 180)
+			(uuid "87f5e4b0-3f93-42d7-9397-aa84baa1f336")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LINE1P" output
+			(at 147.32 110.49 180)
+			(uuid "4d3ebb9b-5e4f-4fdc-b932-93449612204c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 		(instances
@@ -48,7 +128,7 @@
 		)
 	)
 	(sheet
-		(at 55.88 63.5)
+		(at 120.65 54.61)
 		(size 25.4 19.05)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -64,7 +144,7 @@
 		)
 		(uuid "a4903a6d-3e7a-4c44-aec9-2a339869829c")
 		(property "Sheetname" "Power Supply"
-			(at 55.88 62.7884 0)
+			(at 120.65 53.8984 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -73,7 +153,7 @@
 			)
 		)
 		(property "Sheetfile" "power_supply.kicad_sch"
-			(at 55.88 83.1346 0)
+			(at 120.65 74.2446 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -90,8 +170,8 @@
 		)
 	)
 	(sheet
-		(at 113.665 63.5)
-		(size 27.305 19.05)
+		(at 89.535 96.52)
+		(size 27.305 20.32)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -106,7 +186,7 @@
 		)
 		(uuid "eeb107b8-a95e-49ea-ad5e-1f3b2bdc6de0")
 		(property "Sheetname" "ICs"
-			(at 113.665 62.7884 0)
+			(at 89.535 95.8084 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -115,7 +195,7 @@
 			)
 		)
 		(property "Sheetfile" "ic.kicad_sch"
-			(at 113.665 83.1346 0)
+			(at 89.535 117.4246 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -124,7 +204,7 @@
 			)
 		)
 		(pin "LEFT_LOM" output
-			(at 140.97 66.675 0)
+			(at 116.84 101.6 0)
 			(uuid "f78ddbf1-62f3-4881-8719-7676b6a074ed")
 			(effects
 				(font
@@ -134,7 +214,7 @@
 			)
 		)
 		(pin "LEFT_LOP" output
-			(at 140.97 68.58 0)
+			(at 116.84 104.14 0)
 			(uuid "9e39d6fb-c3da-44db-87bd-0782572ac1eb")
 			(effects
 				(font
@@ -144,7 +224,7 @@
 			)
 		)
 		(pin "LINE1M" input
-			(at 140.97 73.025 0)
+			(at 116.84 107.95 0)
 			(uuid "c3f4ed5c-e9cc-4840-857e-a0787ea1418e")
 			(effects
 				(font
@@ -154,7 +234,7 @@
 			)
 		)
 		(pin "LINE1P" input
-			(at 140.97 74.93 0)
+			(at 116.84 110.49 0)
 			(uuid "c08f69b6-2d5f-4b76-a467-8e236fd547df")
 			(effects
 				(font

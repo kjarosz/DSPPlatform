@@ -1478,157 +1478,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Device:FerriteBead_Small"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "FB"
-				(at 1.905 1.27 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "FerriteBead_Small"
-				(at 1.905 -1.27 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" ""
-				(at -1.778 0 90)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" "~"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" "Ferrite bead, small symbol"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_keywords" "L ferrite bead inductor filter"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_fp_filters" "Inductor_* L_* *Ferrite*"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "FerriteBead_Small_0_1"
-				(polyline
-					(pts
-						(xy -1.8288 0.2794) (xy -1.1176 1.4986) (xy 1.8288 -0.2032) (xy 1.1176 -1.4224) (xy -1.8288 0.2794)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 0.889) (xy 0 1.2954)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 -1.27) (xy 0 -0.7874)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "FerriteBead_Small_1_1"
-				(pin passive line
-					(at 0 2.54 270)
-					(length 1.27)
-					(name "~"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -2.54 90)
-					(length 1.27)
-					(name "~"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Device:R"
 			(pin_numbers
 				(hide yes)
@@ -6471,7 +6320,13 @@
 		(at 138.43 66.04)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "19c52080-84d2-4869-b359-e147adb6c48a")
+		(uuid "162d2c00-ba3c-4055-b647-01d531d26555")
+	)
+	(junction
+		(at 143.51 76.2)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "18817169-79f8-477b-ac8b-947d337e47bd")
 	)
 	(junction
 		(at 133.35 76.2)
@@ -6490,6 +6345,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "1f705789-a808-4658-ac7d-6d886b1a0af0")
+	)
+	(junction
+		(at 327.66 129.54)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "252627bf-b6f6-4938-9f8e-6d6b275aa35d")
 	)
 	(junction
 		(at 133.35 66.04)
@@ -6558,12 +6419,6 @@
 		(uuid "457a507e-005f-441d-9cc7-6366e6268b58")
 	)
 	(junction
-		(at 327.66 128.905)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "536468d0-5519-40e7-953d-a6b2cf83e806")
-	)
-	(junction
 		(at 314.96 176.53)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6580,12 +6435,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5ee8221f-5626-49ab-8337-8fab953c34f8")
-	)
-	(junction
-		(at 308.61 118.745)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "6363cd62-0560-4eb2-b3e6-709d9b07d86d")
 	)
 	(junction
 		(at 87.63 127)
@@ -6628,12 +6477,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "79e7a6ac-218d-491b-849f-bfc1e3ad9237")
-	)
-	(junction
-		(at 318.77 118.745)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "7ae0087c-2dd8-4cad-a364-45ec42cbced9")
 	)
 	(junction
 		(at 172.72 81.28)
@@ -6684,7 +6527,7 @@
 		(uuid "b7fa4968-cfc1-4cd5-839a-b042f0497747")
 	)
 	(junction
-		(at 323.85 118.745)
+		(at 323.85 118.11)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c0d6637c-aeda-4c89-a845-644211ba82d5")
@@ -6730,6 +6573,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d37bdb0b-1770-49d6-9749-acdffe2e6753")
+	)
+	(junction
+		(at 133.35 68.58)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d3dab52f-7b04-429a-951f-65cb949f40d8")
 	)
 	(junction
 		(at 160.02 81.28)
@@ -6780,6 +6629,12 @@
 		(uuid "eea6f169-1a87-44c6-aa82-70823f70f591")
 	)
 	(junction
+		(at 331.47 118.11)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ef9d8bf5-45bb-4d00-a5bc-ac92fd429d11")
+	)
+	(junction
 		(at 313.69 102.87)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6797,6 +6652,466 @@
 		(color 0 0 0 0)
 		(uuid "fdbbbd18-b596-4b44-9d8b-2b9f4a53faf6")
 	)
+	(no_connect
+		(at 132.08 101.6)
+		(uuid "041c559e-e5f9-41a9-a546-13c983a7a15c")
+	)
+	(no_connect
+		(at 132.08 215.9)
+		(uuid "09ac646a-bb05-4baf-8441-7abddf3cd81b")
+	)
+	(no_connect
+		(at 132.08 185.42)
+		(uuid "0c7ee12b-e1ca-46bb-878a-01e663d1edaa")
+	)
+	(no_connect
+		(at 132.08 223.52)
+		(uuid "0c965503-2edd-43b3-9d55-96a46969a417")
+	)
+	(no_connect
+		(at 132.08 119.38)
+		(uuid "11e061af-c26f-4e67-9249-490b62670d8f")
+	)
+	(no_connect
+		(at 208.28 172.72)
+		(uuid "145d8fd7-c5e9-4a86-9d04-b036c60da997")
+	)
+	(no_connect
+		(at 208.28 104.14)
+		(uuid "16a92db5-d9db-40da-9e47-de6466a5de14")
+	)
+	(no_connect
+		(at 208.28 182.88)
+		(uuid "16c75bc1-774a-4010-adee-25e7ebaba37c")
+	)
+	(no_connect
+		(at 132.08 165.1)
+		(uuid "17f6df9e-d736-4843-8ce7-1dcf7fb271b7")
+	)
+	(no_connect
+		(at 132.08 193.04)
+		(uuid "18466143-ec90-42df-be82-989831e9a3b4")
+	)
+	(no_connect
+		(at 336.55 139.7)
+		(uuid "19e0557e-5f12-4e6e-86a0-b94fe8993568")
+	)
+	(no_connect
+		(at 132.08 152.4)
+		(uuid "1a6a7d74-04a9-43ec-850a-6620ccfec6a5")
+	)
+	(no_connect
+		(at 208.28 228.6)
+		(uuid "24cfe0c3-7581-486b-8568-dc8a612d9bb7")
+	)
+	(no_connect
+		(at 208.28 162.56)
+		(uuid "2585834f-53eb-45c5-9d61-6649ed3b6429")
+	)
+	(no_connect
+		(at 208.28 91.44)
+		(uuid "26755279-5bce-4d3b-ac01-207a46258b5b")
+	)
+	(no_connect
+		(at 336.55 158.75)
+		(uuid "2956a152-835c-44fa-995b-12eeaffc6d6d")
+	)
+	(no_connect
+		(at 208.28 142.24)
+		(uuid "2cec56e7-999e-4fe3-b3f2-c6db504eb3b0")
+	)
+	(no_connect
+		(at 208.28 170.18)
+		(uuid "2dfea419-56b8-4d54-84e2-78681699fc43")
+	)
+	(no_connect
+		(at 132.08 190.5)
+		(uuid "33fec115-8f7a-4283-b92b-8a653bfd9f06")
+	)
+	(no_connect
+		(at 132.08 210.82)
+		(uuid "3b263cda-eccf-4801-9e54-9b50d37fea0c")
+	)
+	(no_connect
+		(at 132.08 162.56)
+		(uuid "3cad8d11-53e9-4eff-badd-85da0c25f84e")
+	)
+	(no_connect
+		(at 132.08 228.6)
+		(uuid "3f9f004f-a7e0-43b3-9583-08ed921b3119")
+	)
+	(no_connect
+		(at 208.28 233.68)
+		(uuid "3fa0926c-b11c-4006-8b9c-8d17f5a26da3")
+	)
+	(no_connect
+		(at 208.28 238.76)
+		(uuid "439b67ad-f85f-46ff-8033-d44955237384")
+	)
+	(no_connect
+		(at 336.55 142.24)
+		(uuid "43e301a7-7c03-4d21-a0c5-e6c7acb00157")
+	)
+	(no_connect
+		(at 132.08 180.34)
+		(uuid "4554d874-fdb2-48fb-9620-309a21f8c484")
+	)
+	(no_connect
+		(at 132.08 167.64)
+		(uuid "49b5d7ff-1491-40e4-8064-211246cc2bff")
+	)
+	(no_connect
+		(at 208.28 243.84)
+		(uuid "4c0d2069-78ab-4c29-a891-e43b06f00ce3")
+	)
+	(no_connect
+		(at 132.08 127)
+		(uuid "4d25878f-09df-4c81-8da3-0c2c23dc6ba0")
+	)
+	(no_connect
+		(at 208.28 101.6)
+		(uuid "4ec81936-f7c3-4d14-9f22-b65476fb0d3b")
+	)
+	(no_connect
+		(at 132.08 236.22)
+		(uuid "4f97096b-f599-44b0-b1d5-b69d27883a90")
+	)
+	(no_connect
+		(at 132.08 200.66)
+		(uuid "51f53ff3-e5fd-46b7-a350-a26f378b2e9d")
+	)
+	(no_connect
+		(at 208.28 231.14)
+		(uuid "54e95a6a-a2d9-4bf0-ab7b-0cb120503c2a")
+	)
+	(no_connect
+		(at 208.28 144.78)
+		(uuid "59a2742b-0c34-476f-ac77-445e122c1de0")
+	)
+	(no_connect
+		(at 208.28 154.94)
+		(uuid "5b9d0641-cc40-4a1f-9d01-49db66f97963")
+	)
+	(no_connect
+		(at 132.08 170.18)
+		(uuid "5c677b0f-d398-4481-ae9d-1a19399d510b")
+	)
+	(no_connect
+		(at 336.55 154.94)
+		(uuid "5d7ed947-eecc-486f-985f-5620f089d657")
+	)
+	(no_connect
+		(at 336.55 163.83)
+		(uuid "61088a4d-0b33-442d-b443-1fcc31b30f27")
+	)
+	(no_connect
+		(at 208.28 137.16)
+		(uuid "65682f97-f62d-4a80-9692-4ea1a04c73c4")
+	)
+	(no_connect
+		(at 208.28 198.12)
+		(uuid "66606920-9dd5-4f58-b4ac-d9a4a3e20fa9")
+	)
+	(no_connect
+		(at 208.28 215.9)
+		(uuid "67ca49b8-6024-4f4c-918c-df27d83e7975")
+	)
+	(no_connect
+		(at 132.08 177.8)
+		(uuid "6a4d7375-d0f7-461d-9a4e-a0c197635a69")
+	)
+	(no_connect
+		(at 208.28 180.34)
+		(uuid "6aaab628-c706-41f9-a375-0f8ec0ab1d4f")
+	)
+	(no_connect
+		(at 208.28 241.3)
+		(uuid "6b28a2a2-92eb-4706-8e87-cd92ad7d65e4")
+	)
+	(no_connect
+		(at 208.28 109.22)
+		(uuid "6b9d1692-14a5-48ce-ada2-77a7cddf2706")
+	)
+	(no_connect
+		(at 208.28 121.92)
+		(uuid "714e9d7b-c7c5-468d-af03-66203caeb2a9")
+	)
+	(no_connect
+		(at 132.08 220.98)
+		(uuid "7294d100-d32c-49fc-9b07-cbf9dd0a6d0a")
+	)
+	(no_connect
+		(at 132.08 248.92)
+		(uuid "7bd90a6c-94f9-4fa7-bc40-bb3e1527b883")
+	)
+	(no_connect
+		(at 132.08 238.76)
+		(uuid "7cc78bf0-a7ef-4eda-a275-3e4efc698c02")
+	)
+	(no_connect
+		(at 132.08 213.36)
+		(uuid "87b28902-c886-49d7-8eac-dd19a1cb8f3b")
+	)
+	(no_connect
+		(at 208.28 251.46)
+		(uuid "8f0d595b-5fd0-48d7-8902-12b20d26115a")
+	)
+	(no_connect
+		(at 208.28 167.64)
+		(uuid "8f386d81-b785-4181-a027-c04d5cde590f")
+	)
+	(no_connect
+		(at 208.28 187.96)
+		(uuid "8f5ea29a-63f8-4c49-b7e8-6892a2901973")
+	)
+	(no_connect
+		(at 132.08 106.68)
+		(uuid "90dc57bf-de69-4af0-b3e2-a8068497c13b")
+	)
+	(no_connect
+		(at 132.08 139.7)
+		(uuid "91732690-a528-4a6c-9f27-f88dca3cc1c2")
+	)
+	(no_connect
+		(at 132.08 142.24)
+		(uuid "95cbb531-5d82-4da4-b8b1-916ab7d2a815")
+	)
+	(no_connect
+		(at 132.08 205.74)
+		(uuid "96991b11-3270-4952-aa4e-3805f8c6c0bd")
+	)
+	(no_connect
+		(at 208.28 256.54)
+		(uuid "96c281bf-0393-4851-8bdc-5b0fe5b6b68a")
+	)
+	(no_connect
+		(at 132.08 251.46)
+		(uuid "9709d3ec-b4c9-4e9f-863b-314afbfd489f")
+	)
+	(no_connect
+		(at 132.08 208.28)
+		(uuid "975adc22-52c3-4364-b299-fce4d0e020b2")
+	)
+	(no_connect
+		(at 208.28 157.48)
+		(uuid "97bed47b-8386-411b-9d25-e4eec84eced5")
+	)
+	(no_connect
+		(at 336.55 161.29)
+		(uuid "9a378cb6-2e85-47d9-bb8f-08f3bde13b03")
+	)
+	(no_connect
+		(at 132.08 172.72)
+		(uuid "9a523659-04c0-4bba-a363-e8fa030b9c1a")
+	)
+	(no_connect
+		(at 132.08 144.78)
+		(uuid "9b22b26c-1520-41b8-9580-c2a2513ca726")
+	)
+	(no_connect
+		(at 208.28 193.04)
+		(uuid "9c1a542b-be56-4040-afb6-06f55f91fa89")
+	)
+	(no_connect
+		(at 208.28 223.52)
+		(uuid "9c4494e7-41cd-49d8-b1b8-b8e735323eaf")
+	)
+	(no_connect
+		(at 208.28 210.82)
+		(uuid "9c913a6a-e82f-4e7e-96fc-b01a13124c8f")
+	)
+	(no_connect
+		(at 208.28 139.7)
+		(uuid "9d111473-b342-4c30-a67f-4099f7222b9a")
+	)
+	(no_connect
+		(at 132.08 121.92)
+		(uuid "a133d97b-fb6c-4952-bbbe-46276b261dd3")
+	)
+	(no_connect
+		(at 208.28 190.5)
+		(uuid "a35cb047-ca66-4e61-8074-2a9e371a181c")
+	)
+	(no_connect
+		(at 336.55 152.4)
+		(uuid "a5e8d187-a1b5-485e-b359-643ca45a81d3")
+	)
+	(no_connect
+		(at 208.28 226.06)
+		(uuid "a935f941-cf1d-4211-b4ca-ab5699224731")
+	)
+	(no_connect
+		(at 185.42 81.28)
+		(uuid "aab98fa0-cc7b-4baa-b248-72cbd09da914")
+	)
+	(no_connect
+		(at 132.08 233.68)
+		(uuid "abeb1bf4-34b8-4bd6-8bf0-fe98b9c146d6")
+	)
+	(no_connect
+		(at 132.08 187.96)
+		(uuid "aca5a988-65dc-43f2-b973-9a31f505b8f7")
+	)
+	(no_connect
+		(at 208.28 165.1)
+		(uuid "af88c90d-b075-4ba7-9e4c-c39e615afba0")
+	)
+	(no_connect
+		(at 208.28 185.42)
+		(uuid "b1f95eee-8788-4767-b6c4-5ac88b3202da")
+	)
+	(no_connect
+		(at 208.28 93.98)
+		(uuid "b2a7aa6d-40ce-471a-b27c-4e5295384348")
+	)
+	(no_connect
+		(at 132.08 132.08)
+		(uuid "b5eee091-febc-45ed-bb46-696a2ed54cfb")
+	)
+	(no_connect
+		(at 208.28 248.92)
+		(uuid "b6b84a5e-1622-46ec-b7e5-900229ebac4f")
+	)
+	(no_connect
+		(at 208.28 99.06)
+		(uuid "b7864a93-96b4-4895-9572-9519b42036db")
+	)
+	(no_connect
+		(at 208.28 96.52)
+		(uuid "b78e0ddf-c045-48b2-9c8e-8595c6f25cc5")
+	)
+	(no_connect
+		(at 132.08 231.14)
+		(uuid "bd86a244-af65-44f1-ad29-deb036e91a49")
+	)
+	(no_connect
+		(at 132.08 175.26)
+		(uuid "bdaae862-5760-4718-bc03-878f1e6b1779")
+	)
+	(no_connect
+		(at 208.28 160.02)
+		(uuid "bf0a3daf-9423-47e3-9c99-add3083db222")
+	)
+	(no_connect
+		(at 132.08 147.32)
+		(uuid "c1fa49aa-d290-4770-bb47-e2c9ce8121bc")
+	)
+	(no_connect
+		(at 208.28 116.84)
+		(uuid "c408b242-2437-4d18-80be-07950accb035")
+	)
+	(no_connect
+		(at 208.28 220.98)
+		(uuid "c42f7185-7408-4b5e-a5a9-90a19f32e0c6")
+	)
+	(no_connect
+		(at 132.08 182.88)
+		(uuid "c7d4c99e-75d0-4640-b301-b0f59bc64dda")
+	)
+	(no_connect
+		(at 132.08 226.06)
+		(uuid "c8ac80b0-9999-41bd-9a36-86ca13ef96a8")
+	)
+	(no_connect
+		(at 208.28 147.32)
+		(uuid "ccb179ed-343d-488e-b4a0-2ddd313bd63c")
+	)
+	(no_connect
+		(at 132.08 129.54)
+		(uuid "cf1b82c9-d3d6-4f70-ae74-7aaa60100545")
+	)
+	(no_connect
+		(at 132.08 154.94)
+		(uuid "d0118523-b55b-41be-b6fd-7bc310f3a1c4")
+	)
+	(no_connect
+		(at 132.08 137.16)
+		(uuid "d0cece0f-e153-4128-93cc-f15bfe91e9b0")
+	)
+	(no_connect
+		(at 208.28 254)
+		(uuid "d2a736ce-a45f-4b4d-ae21-d60ce585d50c")
+	)
+	(no_connect
+		(at 132.08 124.46)
+		(uuid "d3df1829-92e4-4fed-8fb5-758e3bfee178")
+	)
+	(no_connect
+		(at 132.08 134.62)
+		(uuid "dc6c0e82-5375-4c72-9d3e-1a6eeb5b39c3")
+	)
+	(no_connect
+		(at 208.28 177.8)
+		(uuid "de222790-3392-47db-bb4e-1e23de53a24c")
+	)
+	(no_connect
+		(at 208.28 200.66)
+		(uuid "de4f6a18-baf6-4b67-9cd7-f25f411b9234")
+	)
+	(no_connect
+		(at 132.08 149.86)
+		(uuid "de9b8955-9e07-4171-84c0-75dcd0aa7a3b")
+	)
+	(no_connect
+		(at 132.08 157.48)
+		(uuid "e0c0d996-5520-4991-958a-171cd51f26fa")
+	)
+	(no_connect
+		(at 208.28 114.3)
+		(uuid "e263bedd-45ce-4746-9140-5db0f986a30a")
+	)
+	(no_connect
+		(at 208.28 134.62)
+		(uuid "e5df8b6c-5d0e-4456-a970-0aaccf793b49")
+	)
+	(no_connect
+		(at 208.28 236.22)
+		(uuid "e72a0354-8d15-4424-94a7-31eed3b038a8")
+	)
+	(no_connect
+		(at 132.08 218.44)
+		(uuid "e80485c5-0f0e-417c-8066-052a432c6774")
+	)
+	(no_connect
+		(at 208.28 106.68)
+		(uuid "e9d625c3-1608-4370-971c-30451ce00167")
+	)
+	(no_connect
+		(at 132.08 198.12)
+		(uuid "eaf2b259-f250-43b2-92f3-0d37378b13b1")
+	)
+	(no_connect
+		(at 208.28 111.76)
+		(uuid "ed03f0f0-30d9-437e-90dd-af6b1b153b61")
+	)
+	(no_connect
+		(at 132.08 195.58)
+		(uuid "edf8d840-0731-4c3d-a440-d4bf22684bf5")
+	)
+	(no_connect
+		(at 336.55 166.37)
+		(uuid "f007ecf9-fb03-48f9-b49e-8625b7799af7")
+	)
+	(no_connect
+		(at 208.28 119.38)
+		(uuid "f0788e1a-349d-468c-b124-bce94492c17a")
+	)
+	(no_connect
+		(at 132.08 241.3)
+		(uuid "f4346e4b-d8ce-4a8a-a77f-6c4faa28212e")
+	)
+	(no_connect
+		(at 208.28 213.36)
+		(uuid "fb649788-2ed1-4b79-abec-33e8787b0a61")
+	)
+	(no_connect
+		(at 208.28 246.38)
+		(uuid "fb8c30cf-d9b4-4010-a838-54703746bba1")
+	)
+	(no_connect
+		(at 132.08 243.84)
+		(uuid "fbb115ee-2505-4509-a08f-6d2a70218d3c")
+	)
 	(wire
 		(pts
 			(xy 87.63 111.76) (xy 87.63 127)
@@ -6809,7 +7124,7 @@
 	)
 	(wire
 		(pts
-			(xy 318.77 118.745) (xy 318.77 135.89)
+			(xy 318.77 118.11) (xy 318.77 135.89)
 		)
 		(stroke
 			(width 0)
@@ -6839,7 +7154,7 @@
 	)
 	(wire
 		(pts
-			(xy 308.61 118.745) (xy 308.61 135.89)
+			(xy 308.61 118.11) (xy 308.61 135.89)
 		)
 		(stroke
 			(width 0)
@@ -7079,7 +7394,7 @@
 	)
 	(wire
 		(pts
-			(xy 327.66 128.905) (xy 330.835 128.905)
+			(xy 327.66 129.54) (xy 331.47 129.54)
 		)
 		(stroke
 			(width 0)
@@ -7106,16 +7421,6 @@
 			(type default)
 		)
 		(uuid "2fac5770-4939-47ae-abd7-08e2ac3f5978")
-	)
-	(wire
-		(pts
-			(xy 308.61 118.11) (xy 308.61 118.745)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "30e9957c-818f-4c5c-8d3c-a1c6a61c5bc3")
 	)
 	(wire
 		(pts
@@ -7169,7 +7474,7 @@
 	)
 	(wire
 		(pts
-			(xy 318.77 118.745) (xy 323.85 118.745)
+			(xy 318.77 118.11) (xy 323.85 118.11)
 		)
 		(stroke
 			(width 0)
@@ -7249,7 +7554,7 @@
 	)
 	(wire
 		(pts
-			(xy 323.85 128.905) (xy 323.85 128.27)
+			(xy 323.85 129.54) (xy 323.85 128.27)
 		)
 		(stroke
 			(width 0)
@@ -7369,6 +7674,16 @@
 	)
 	(wire
 		(pts
+			(xy 327.66 130.81) (xy 327.66 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4a9b59ce-ab1e-4197-9efd-b25a51d677dc")
+	)
+	(wire
+		(pts
 			(xy 217.17 129.54) (xy 208.28 129.54)
 		)
 		(stroke
@@ -7439,6 +7754,16 @@
 	)
 	(wire
 		(pts
+			(xy 143.51 76.2) (xy 138.43 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5dc0766a-4b82-45d2-8718-2cda94f67e2c")
+	)
+	(wire
+		(pts
 			(xy 208.28 152.4) (xy 269.24 152.4)
 		)
 		(stroke
@@ -7469,7 +7794,7 @@
 	)
 	(wire
 		(pts
-			(xy 330.835 118.745) (xy 330.835 120.65)
+			(xy 331.47 118.11) (xy 331.47 120.65)
 		)
 		(stroke
 			(width 0)
@@ -7479,7 +7804,7 @@
 	)
 	(wire
 		(pts
-			(xy 323.85 118.745) (xy 323.85 120.65)
+			(xy 323.85 118.11) (xy 323.85 120.65)
 		)
 		(stroke
 			(width 0)
@@ -7669,16 +7994,6 @@
 	)
 	(wire
 		(pts
-			(xy 138.43 66.04) (xy 138.43 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "75893880-4473-4e8d-9173-8fe5262104e5")
-	)
-	(wire
-		(pts
 			(xy 147.32 71.12) (xy 147.32 76.2)
 		)
 		(stroke
@@ -7726,6 +8041,16 @@
 			(type default)
 		)
 		(uuid "79a4c961-6430-4f96-a978-4aec74fb3a72")
+	)
+	(wire
+		(pts
+			(xy 331.47 115.57) (xy 331.47 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7a96829f-e5f7-46d9-b0d2-2308270abd53")
 	)
 	(wire
 		(pts
@@ -7899,6 +8224,16 @@
 	)
 	(wire
 		(pts
+			(xy 138.43 66.04) (xy 143.51 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "933cf460-6db4-4fdf-9812-50ac5f2ce441")
+	)
+	(wire
+		(pts
 			(xy 113.03 68.58) (xy 118.11 68.58)
 		)
 		(stroke
@@ -7916,16 +8251,6 @@
 			(type default)
 		)
 		(uuid "993fc2ee-0151-4fd6-b173-3067ccbe2854")
-	)
-	(wire
-		(pts
-			(xy 314.96 118.745) (xy 318.77 118.745)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9ab3eadf-a30e-497a-a048-46d52f801f3f")
 	)
 	(wire
 		(pts
@@ -7969,7 +8294,7 @@
 	)
 	(wire
 		(pts
-			(xy 180.34 58.42) (xy 187.96 58.42)
+			(xy 176.53 58.42) (xy 187.96 58.42)
 		)
 		(stroke
 			(width 0)
@@ -7999,6 +8324,26 @@
 	)
 	(wire
 		(pts
+			(xy 323.85 118.11) (xy 331.47 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a4fd8a40-1303-406d-af13-50b46703f9fa")
+	)
+	(wire
+		(pts
+			(xy 138.43 68.58) (xy 133.35 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a9c3f76d-ee15-4580-9df4-04913b13c278")
+	)
+	(wire
+		(pts
 			(xy 170.18 81.28) (xy 172.72 81.28)
 		)
 		(stroke
@@ -8019,6 +8364,16 @@
 	)
 	(wire
 		(pts
+			(xy 143.51 66.04) (xy 143.51 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ab8b57b4-8df0-418a-a89d-e2e1b37044b4")
+	)
+	(wire
+		(pts
 			(xy 260.35 149.86) (xy 295.91 149.86)
 		)
 		(stroke
@@ -8029,7 +8384,7 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 58.42) (xy 172.72 58.42)
+			(xy 157.48 58.42) (xy 168.91 58.42)
 		)
 		(stroke
 			(width 0)
@@ -8189,17 +8544,7 @@
 	)
 	(wire
 		(pts
-			(xy 323.85 118.745) (xy 330.835 118.745)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dac4f6c6-f383-4e03-a64a-cd1c41ed430d")
-	)
-	(wire
-		(pts
-			(xy 323.85 128.905) (xy 327.66 128.905)
+			(xy 323.85 129.54) (xy 327.66 129.54)
 		)
 		(stroke
 			(width 0)
@@ -8249,7 +8594,7 @@
 	)
 	(wire
 		(pts
-			(xy 147.32 76.2) (xy 138.43 76.2)
+			(xy 147.32 76.2) (xy 143.51 76.2)
 		)
 		(stroke
 			(width 0)
@@ -8339,16 +8684,6 @@
 	)
 	(wire
 		(pts
-			(xy 327.66 129.54) (xy 327.66 128.905)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f1a4635b-728a-44df-a88e-c87a84082818")
-	)
-	(wire
-		(pts
 			(xy 296.545 118.11) (xy 296.545 120.015)
 		)
 		(stroke
@@ -8399,7 +8734,7 @@
 	)
 	(wire
 		(pts
-			(xy 330.835 128.905) (xy 330.835 128.27)
+			(xy 331.47 129.54) (xy 331.47 128.27)
 		)
 		(stroke
 			(width 0)
@@ -8416,16 +8751,6 @@
 			(type default)
 		)
 		(uuid "f7386adb-69f4-42a6-ab9f-eed86b709423")
-	)
-	(wire
-		(pts
-			(xy 308.61 118.745) (xy 309.88 118.745)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f7edab68-7e5f-4122-9f3a-3595d2c5ee8d")
 	)
 	(wire
 		(pts
@@ -9280,7 +9605,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 			(at 277.622 134.62 90)
 			(effects
 				(font
@@ -9481,7 +9806,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 			(at 290.5252 127.635 0)
 			(effects
 				(font
@@ -9592,7 +9917,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 327.66 129.54 0)
+		(at 327.66 130.81 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -9601,7 +9926,7 @@
 		(fields_autoplaced yes)
 		(uuid "16e593ea-780a-4027-a4fb-7b30094a7d35")
 		(property "Reference" "#PWR0107"
-			(at 327.66 135.89 0)
+			(at 327.66 137.16 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9610,7 +9935,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 327.66 133.985 0)
+			(at 327.66 135.255 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9619,7 +9944,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 327.66 129.54 0)
+			(at 327.66 130.81 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9628,7 +9953,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 327.66 129.54 0)
+			(at 327.66 130.81 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9637,7 +9962,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 327.66 129.54 0)
+			(at 327.66 130.81 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9814,7 +10139,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 			(at 267.462 142.24 90)
 			(effects
 				(font
@@ -9922,7 +10247,7 @@
 	)
 	(symbol
 		(lib_id "Device:FerriteBead")
-		(at 176.53 58.42 90)
+		(at 172.72 58.42 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -9931,7 +10256,7 @@
 		(fields_autoplaced yes)
 		(uuid "25b5dd95-9f42-4203-b83c-bb00a800450f")
 		(property "Reference" "FB1"
-			(at 176.4792 50.8 90)
+			(at 172.6692 50.8 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9939,7 +10264,7 @@
 			)
 		)
 		(property "Value" "FerriteBead"
-			(at 176.4792 53.34 90)
+			(at 172.6692 53.34 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9947,7 +10272,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 176.53 60.198 90)
+			(at 172.72 60.198 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9956,7 +10281,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 176.53 58.42 0)
+			(at 172.72 58.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9965,7 +10290,7 @@
 			)
 		)
 		(property "Description" "Ferrite bead"
-			(at 176.53 58.42 0)
+			(at 172.72 58.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10016,7 +10341,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 			(at 124.1552 66.04 0)
 			(effects
 				(font
@@ -10149,7 +10474,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 			(at 329.2602 101.6 0)
 			(effects
 				(font
@@ -10217,7 +10542,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 			(at 295.6052 101.6 0)
 			(effects
 				(font
@@ -10420,7 +10745,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 			(at 336.2452 101.6 0)
 			(effects
 				(font
@@ -10489,7 +10814,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 			(at 119.0752 66.04 0)
 			(effects
 				(font
@@ -10532,7 +10857,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 330.835 124.46 0)
+		(at 331.47 124.46 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -10540,7 +10865,7 @@
 		(dnp no)
 		(uuid "5597a02e-c04d-4a8b-85df-a2cb1edfa6ea")
 		(property "Reference" "C26"
-			(at 331.47 121.92 0)
+			(at 332.105 121.92 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10549,7 +10874,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 331.47 127 0)
+			(at 332.105 127 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10557,8 +10882,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 331.8002 128.27 0)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+			(at 332.4352 128.27 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10567,7 +10892,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 330.835 124.46 0)
+			(at 331.47 124.46 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10576,7 +10901,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 330.835 124.46 0)
+			(at 331.47 124.46 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10703,7 +11028,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 			(at 113.9952 76.2 0)
 			(effects
 				(font
@@ -10771,7 +11096,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 			(at 324.8152 128.27 0)
 			(effects
 				(font
@@ -10839,7 +11164,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 			(at 302.5902 101.6 0)
 			(effects
 				(font
@@ -10908,7 +11233,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 			(at 134.3152 76.2 0)
 			(effects
 				(font
@@ -10974,7 +11299,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 			(at 119.634 95.504 90)
 			(effects
 				(font
@@ -11041,6 +11366,7 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
 		(property "Footprint" ""
@@ -11100,16 +11426,15 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 139.065 64.135 0)
+			(at 138.938 64.77 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
-				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 			(at 139.3952 66.04 0)
 			(effects
 				(font
@@ -11178,7 +11503,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 			(at 124.1552 76.2 0)
 			(effects
 				(font
@@ -11373,6 +11698,7 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
 		(property "Footprint" ""
@@ -11590,7 +11916,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 			(at 148.2852 71.12 0)
 			(effects
 				(font
@@ -11626,6 +11952,72 @@
 			(project "DSPPlatform"
 				(path "/3f9d4524-898d-4f9d-8f35-fdaa8312b477/eeb107b8-a95e-49ea-ad5e-1f3b2bdc6de0"
 					(reference "C14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3VA")
+		(at 331.47 115.57 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a1b30e73-24a5-4269-9ea1-56b53e5b94cf")
+		(property "Reference" "#PWR024"
+			(at 331.47 119.38 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+3.3VA"
+			(at 331.47 110.49 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 331.47 115.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 331.47 115.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3VA\""
+			(at 331.47 115.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "20424c3f-e9b1-48bb-8ffc-209baa3eb27d")
+		)
+		(instances
+			(project ""
+				(path "/3f9d4524-898d-4f9d-8f35-fdaa8312b477/eeb107b8-a95e-49ea-ad5e-1f3b2bdc6de0"
+					(reference "#PWR024")
 					(unit 1)
 				)
 			)
@@ -11722,7 +12114,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 			(at 297.5102 127.635 0)
 			(effects
 				(font
@@ -11791,7 +12183,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 			(at 129.2352 76.2 0)
 			(effects
 				(font
@@ -11980,15 +12372,16 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 138.938 74.676 0)
+			(at 139.446 74.93 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
+				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 			(at 139.3952 76.2 0)
 			(effects
 				(font
@@ -12057,7 +12450,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 			(at 119.0752 76.2 0)
 			(effects
 				(font
@@ -12191,7 +12584,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 			(at 86.0552 101.6 0)
 			(effects
 				(font
@@ -12328,7 +12721,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 			(at 321.6402 101.6 0)
 			(effects
 				(font
@@ -12530,7 +12923,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 			(at 314.6552 101.6 0)
 			(effects
 				(font
@@ -12599,7 +12992,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 			(at 134.3152 66.04 0)
 			(effects
 				(font
@@ -12733,7 +13126,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 			(at 129.2352 66.04 0)
 			(effects
 				(font
@@ -12841,72 +13234,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:FerriteBead_Small")
-		(at 312.42 118.745 270)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "dbec8589-e99d-435d-a845-8e1bc1c71f39")
-		(property "Reference" "FB2"
-			(at 313.69 113.03 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "FerriteBead_Small"
-			(at 318.135 115.57 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 312.42 116.967 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 312.42 118.745 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 312.42 118.745 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "dcffdcd7-3dc6-45fa-9c49-5ae5978472f7")
-		)
-		(pin "2"
-			(uuid "40bd3cc1-392d-4a93-8460-e4fc9980b32b")
-		)
-		(instances
-			(project ""
-				(path "/3f9d4524-898d-4f9d-8f35-fdaa8312b477/eeb107b8-a95e-49ea-ad5e-1f3b2bdc6de0"
-					(reference "FB2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 311.15 179.07 0)
 		(unit 1)
@@ -12999,7 +13326,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 			(at 206.7052 66.04 0)
 			(effects
 				(font
@@ -13133,7 +13460,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 			(at 196.5452 66.04 0)
 			(effects
 				(font

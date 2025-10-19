@@ -953,6 +953,113 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Mechanical:MountingHole_Pad"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(property "Reference" "H"
+				(at 0 6.35 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "MountingHole_Pad"
+				(at 0 4.445 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Mounting Hole with connection"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "mounting hole"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "MountingHole*Pad*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "MountingHole_Pad_0_1"
+				(circle
+					(center 0 1.27)
+					(radius 1.27)
+					(stroke
+						(width 1.27)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "MountingHole_Pad_1_1"
+				(pin input line
+					(at 0 -2.54 90)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Regulator_Linear:AMS1117-1.8"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -2500,6 +2607,12 @@
 		(uuid "9b9fd140-7a93-458b-b980-be1c1772aa32")
 	)
 	(junction
+		(at 43.18 88.9)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "af809bd3-39f6-4a7f-bd4e-24ebebae4ad5")
+	)
+	(junction
 		(at 142.24 128.27)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2540,6 +2653,18 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e6bcf86f-8861-450d-abf3-4685ccf5a860")
+	)
+	(junction
+		(at 35.56 88.9)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e7bd5653-a0d4-45ce-9186-f613ea97a5ed")
+	)
+	(junction
+		(at 50.8 88.9)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ec334261-2cc1-483d-9c8d-7170a204105b")
 	)
 	(junction
 		(at 142.24 76.2)
@@ -2656,6 +2781,16 @@
 			(type default)
 		)
 		(uuid "291934fb-faa0-43f9-a599-f1f618bbed35")
+	)
+	(wire
+		(pts
+			(xy 35.56 88.9) (xy 27.94 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "32111a7c-0f54-473c-97c6-4b595841c0c5")
 	)
 	(wire
 		(pts
@@ -2779,7 +2914,7 @@
 	)
 	(wire
 		(pts
-			(xy 43.18 60.96) (xy 27.94 60.96)
+			(xy 58.42 60.96) (xy 27.94 60.96)
 		)
 		(stroke
 			(width 0)
@@ -2919,6 +3054,16 @@
 	)
 	(wire
 		(pts
+			(xy 43.18 88.9) (xy 43.18 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7e2c773c-110d-40f8-8ee2-92a9a12dac48")
+	)
+	(wire
+		(pts
 			(xy 101.6 128.27) (xy 101.6 123.19)
 		)
 		(stroke
@@ -2926,6 +3071,16 @@
 			(type default)
 		)
 		(uuid "81961bfb-6d36-4efa-a1d9-b4a59d73d5f5")
+	)
+	(wire
+		(pts
+			(xy 58.42 88.9) (xy 50.8 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "83290a85-7376-401a-bd83-ea750a7d92c0")
 	)
 	(wire
 		(pts
@@ -2939,7 +3094,7 @@
 	)
 	(wire
 		(pts
-			(xy 43.18 60.96) (xy 43.18 67.31)
+			(xy 58.42 60.96) (xy 58.42 88.9)
 		)
 		(stroke
 			(width 0)
@@ -3006,6 +3161,16 @@
 			(type default)
 		)
 		(uuid "958156f4-2190-4084-947d-a39592e0a52d")
+	)
+	(wire
+		(pts
+			(xy 43.18 88.9) (xy 35.56 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "959d9b3e-af10-4498-86de-6c383334552b")
 	)
 	(wire
 		(pts
@@ -3076,6 +3241,16 @@
 			(type default)
 		)
 		(uuid "a5d7ed89-6741-4b53-bb41-afc956a962eb")
+	)
+	(wire
+		(pts
+			(xy 50.8 88.9) (xy 43.18 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a837e05d-2e5f-4ce8-b1a1-a010d06d3b13")
 	)
 	(wire
 		(pts
@@ -3306,6 +3481,82 @@
 			(type default)
 		)
 		(uuid "feef345f-cb7b-462f-a6b8-e786cc08cec3")
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole_Pad")
+		(at 35.56 86.36 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "02609325-968c-4d30-b6c5-cd10763bc802")
+		(property "Reference" "H2"
+			(at 34.036 82.042 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole_Pad"
+			(at 38.1 86.3599 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_2.2mm_M2_Pad"
+			(at 35.56 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 35.56 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Mounting Hole with connection"
+			(at 35.56 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" ""
+			(at 35.56 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "a4138b88-ed9a-49bb-b6c7-d693afbd5f02")
+		)
+		(instances
+			(project "DSPPlatform"
+				(path "/3f9d4524-898d-4f9d-8f35-fdaa8312b477/a4903a6d-3e7a-4c44-aec9-2a339869829c"
+					(reference "H2")
+					(unit 1)
+				)
+			)
+		)
 	)
 	(symbol
 		(lib_id "power:+1V8")
@@ -3643,7 +3894,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 43.18 67.31 0)
+		(at 43.18 95.25 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3652,7 +3903,7 @@
 		(fields_autoplaced yes)
 		(uuid "3af79b9f-523a-4668-81ec-32a24a4016e0")
 		(property "Reference" "#PWR012"
-			(at 43.18 73.66 0)
+			(at 43.18 101.6 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3661,7 +3912,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 43.18 72.39 0)
+			(at 43.18 100.33 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3669,7 +3920,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 43.18 67.31 0)
+			(at 43.18 95.25 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3678,7 +3929,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 43.18 67.31 0)
+			(at 43.18 95.25 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3687,7 +3938,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name GND , ground"
-			(at 43.18 67.31 0)
+			(at 43.18 95.25 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3696,7 +3947,7 @@
 			)
 		)
 		(property "MPN" ""
-			(at 43.18 67.31 0)
+			(at 43.18 95.25 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4501,6 +4752,82 @@
 		)
 	)
 	(symbol
+		(lib_id "Mechanical:MountingHole_Pad")
+		(at 50.8 86.36 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "a141e1b5-eabd-43af-a536-2ada7757ff5b")
+		(property "Reference" "H4"
+			(at 49.276 82.042 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole_Pad"
+			(at 53.34 86.3599 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_2.2mm_M2_Pad"
+			(at 50.8 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 50.8 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Mounting Hole with connection"
+			(at 50.8 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" ""
+			(at 50.8 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "0bb313e3-f366-4406-95b6-c5d7f68c7497")
+		)
+		(instances
+			(project "DSPPlatform"
+				(path "/3f9d4524-898d-4f9d-8f35-fdaa8312b477/a4903a6d-3e7a-4c44-aec9-2a339869829c"
+					(reference "H4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C_Polarized")
 		(at 88.9 39.37 0)
 		(unit 1)
@@ -4782,6 +5109,82 @@
 		)
 	)
 	(symbol
+		(lib_id "Mechanical:MountingHole_Pad")
+		(at 43.18 86.36 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "c9f47bf1-3c30-4b11-b0fc-7a0fdd1a6be9")
+		(property "Reference" "H3"
+			(at 41.656 82.042 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole_Pad"
+			(at 45.72 86.3599 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_2.2mm_M2_Pad"
+			(at 43.18 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 43.18 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Mounting Hole with connection"
+			(at 43.18 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" ""
+			(at 43.18 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "25843ba1-25cb-4e91-ac73-90eaeec4b273")
+		)
+		(instances
+			(project "DSPPlatform"
+				(path "/3f9d4524-898d-4f9d-8f35-fdaa8312b477/a4903a6d-3e7a-4c44-aec9-2a339869829c"
+					(reference "H3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 101.6 160.02 0)
 		(unit 1)
@@ -4916,6 +5319,82 @@
 			(project "DSPPlatform"
 				(path "/3f9d4524-898d-4f9d-8f35-fdaa8312b477/a4903a6d-3e7a-4c44-aec9-2a339869829c"
 					(reference "C45")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole_Pad")
+		(at 27.94 86.36 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "d4c7a781-f7d6-452f-96d1-a0196204e839")
+		(property "Reference" "H1"
+			(at 26.416 82.042 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole_Pad"
+			(at 30.48 86.3599 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_2.2mm_M2_Pad"
+			(at 27.94 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 27.94 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Mounting Hole with connection"
+			(at 27.94 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" ""
+			(at 27.94 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "e6f57207-f6d1-4189-8071-748c291623fa")
+		)
+		(instances
+			(project "DSPPlatform"
+				(path "/3f9d4524-898d-4f9d-8f35-fdaa8312b477/a4903a6d-3e7a-4c44-aec9-2a339869829c"
+					(reference "H1")
 					(unit 1)
 				)
 			)

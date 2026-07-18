@@ -128,7 +128,7 @@
 		)
 	)
 	(sheet
-		(at 120.65 54.61)
+		(at 120.015 55.88)
 		(size 25.4 19.05)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -144,7 +144,7 @@
 		)
 		(uuid "a4903a6d-3e7a-4c44-aec9-2a339869829c")
 		(property "Sheetname" "Power Supply"
-			(at 120.65 53.8984 0)
+			(at 120.015 55.1684 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -153,7 +153,7 @@
 			)
 		)
 		(property "Sheetfile" "power_supply.kicad_sch"
-			(at 120.65 74.2446 0)
+			(at 120.015 75.5146 0)
 			(effects
 				(font
 					(size 1.27 1.27)

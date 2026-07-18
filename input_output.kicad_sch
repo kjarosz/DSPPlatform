@@ -1364,6 +1364,12 @@
 		(uuid "14f09dd0-8174-4fb8-a24d-acd7376e39ea")
 	)
 	(junction
+		(at 121.92 68.58)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2b6fa57f-6f54-4208-bfea-8b7141c02623")
+	)
+	(junction
 		(at 86.36 68.58)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1376,22 +1382,16 @@
 		(uuid "3a09666d-2a91-48ff-987f-ad7d06d8e31b")
 	)
 	(junction
+		(at 146.05 66.04)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3afe0238-83bd-4813-8acc-72eafc45a3dc")
+	)
+	(junction
 		(at 211.455 68.58)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3b3943ef-95eb-466b-b290-28a0b8bd7d22")
-	)
-	(junction
-		(at 121.92 69.85)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "46bbdbbb-12b5-421d-9fce-0900c1052557")
-	)
-	(junction
-		(at 146.05 66.04)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "4b7183b3-fca5-4cfd-83e3-3e5ac1982917")
 	)
 	(junction
 		(at 86.36 45.72)
@@ -1494,6 +1494,16 @@
 			(type default)
 		)
 		(uuid "0174f98d-20d6-439d-9e30-be33abea8eff")
+	)
+	(wire
+		(pts
+			(xy 121.92 68.58) (xy 121.92 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "01800c02-fcda-4207-b9df-97b5980fd1e0")
 	)
 	(wire
 		(pts
@@ -1647,7 +1657,7 @@
 	)
 	(wire
 		(pts
-			(xy 127 74.93) (xy 127 77.47)
+			(xy 127 73.66) (xy 127 77.47)
 		)
 		(stroke
 			(width 0)
@@ -1747,7 +1757,7 @@
 	)
 	(wire
 		(pts
-			(xy 127 59.69) (xy 127 57.15)
+			(xy 127 58.42) (xy 127 57.15)
 		)
 		(stroke
 			(width 0)
@@ -1797,17 +1807,7 @@
 	)
 	(wire
 		(pts
-			(xy 121.92 69.85) (xy 121.92 72.39)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "581fffc9-5ad4-49e4-baa2-9d570cf00f35")
-	)
-	(wire
-		(pts
-			(xy 121.92 45.72) (xy 121.92 64.77)
+			(xy 121.92 45.72) (xy 121.92 63.5)
 		)
 		(stroke
 			(width 0)
@@ -1974,16 +1974,6 @@
 			(type default)
 		)
 		(uuid "895420fa-3e18-42d8-84b0-cabf6cccd557")
-	)
-	(wire
-		(pts
-			(xy 121.92 68.58) (xy 121.92 69.85)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "90c196d9-0f03-415e-94f4-bed66c7bc8f5")
 	)
 	(wire
 		(pts
@@ -2157,16 +2147,6 @@
 	)
 	(wire
 		(pts
-			(xy 146.05 45.72) (xy 146.05 66.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bbf9a446-5e57-45e7-b346-84cf4346e6d1")
-	)
-	(wire
-		(pts
 			(xy 199.39 148.59) (xy 199.39 151.765)
 		)
 		(stroke
@@ -2224,6 +2204,16 @@
 			(type default)
 		)
 		(uuid "cdc103ad-b915-4196-9531-dfee5f806c02")
+	)
+	(wire
+		(pts
+			(xy 146.05 45.72) (xy 146.05 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ce2d09d6-1d3e-4601-8788-b6010f0a7127")
 	)
 	(wire
 		(pts
@@ -2357,7 +2347,7 @@
 	)
 	(wire
 		(pts
-			(xy 137.16 67.31) (xy 146.05 66.04)
+			(xy 137.16 66.04) (xy 146.05 66.04)
 		)
 		(stroke
 			(width 0)
@@ -2647,7 +2637,7 @@
 	)
 	(symbol
 		(lib_id "Amplifier_Operational:TL072")
-		(at 129.54 67.31 0)
+		(at 129.54 66.04 0)
 		(mirror x)
 		(unit 2)
 		(exclude_from_sim no)
@@ -2656,7 +2646,7 @@
 		(dnp no)
 		(uuid "131d4a77-1c1d-4151-88e1-d4fd347f99bb")
 		(property "Reference" "U4"
-			(at 132.08 59.69 0)
+			(at 132.08 58.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2664,7 +2654,7 @@
 			)
 		)
 		(property "Value" "TL072"
-			(at 132.08 62.23 0)
+			(at 132.08 60.96 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2672,7 +2662,7 @@
 			)
 		)
 		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
-			(at 129.54 67.31 0)
+			(at 129.54 66.04 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2681,7 +2671,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tl071.pdf"
-			(at 129.54 67.31 0)
+			(at 129.54 66.04 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2690,7 +2680,7 @@
 			)
 		)
 		(property "Description" "Dual Low-Noise JFET-Input Operational Amplifiers, DIP-8/SOIC-8"
-			(at 129.54 67.31 0)
+			(at 129.54 66.04 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4020,7 +4010,7 @@
 	)
 	(symbol
 		(lib_id "Amplifier_Operational:TL072")
-		(at 129.54 67.31 0)
+		(at 129.54 66.04 0)
 		(unit 3)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -4028,7 +4018,7 @@
 		(dnp no)
 		(uuid "784ef54d-e25d-466b-884d-b4867012ac28")
 		(property "Reference" "U4"
-			(at 127.635 66.0399 0)
+			(at 127.635 64.7699 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4038,16 +4028,17 @@
 			)
 		)
 		(property "Value" "TL072"
-			(at 127.635 69.215 0)
+			(at 127.635 67.945 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
+				(hide yes)
 			)
 		)
 		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
-			(at 129.54 67.31 0)
+			(at 129.54 66.04 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4056,7 +4047,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tl071.pdf"
-			(at 129.54 67.31 0)
+			(at 129.54 66.04 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4065,7 +4056,7 @@
 			)
 		)
 		(property "Description" "Dual Low-Noise JFET-Input Operational Amplifiers, DIP-8/SOIC-8"
-			(at 129.54 67.31 0)
+			(at 129.54 66.04 0)
 			(effects
 				(font
 					(size 1.27 1.27)

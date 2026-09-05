@@ -7217,10 +7217,6 @@
 		(uuid "fee2805a-4c4d-44c2-9b62-b2e0b8874541")
 	)
 	(no_connect
-		(at 132.08 210.82)
-		(uuid "0bd306ad-d244-4ab9-8f8d-64fe76dbfd93")
-	)
-	(no_connect
 		(at 132.08 185.42)
 		(uuid "0c7ee12b-e1ca-46bb-878a-01e663d1edaa")
 	)
@@ -7627,6 +7623,10 @@
 	(no_connect
 		(at 132.08 241.3)
 		(uuid "f4346e4b-d8ce-4a8a-a77f-6c4faa28212e")
+	)
+	(no_connect
+		(at 132.08 137.16)
+		(uuid "f5182049-ae0b-405d-afa0-08cc814af7c6")
 	)
 	(no_connect
 		(at 208.28 213.36)
@@ -8282,16 +8282,6 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 137.16) (xy 132.08 137.16)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "50704b31-b71f-4825-98b6-0d3167649c3b")
-	)
-	(wire
-		(pts
 			(xy 104.14 140.97) (xy 104.14 142.24)
 		)
 		(stroke
@@ -8689,6 +8679,16 @@
 			(type default)
 		)
 		(uuid "7d30f053-0bd6-4fbf-a1da-842bf20e73a9")
+	)
+	(wire
+		(pts
+			(xy 123.19 210.82) (xy 132.08 210.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7d62db2e-e343-46e0-8f7e-735a0099a31a")
 	)
 	(wire
 		(pts
@@ -10040,7 +10040,7 @@
 	)
 	(global_label "SAI1_MCLK_A"
 		(shape output)
-		(at 125.73 137.16 180)
+		(at 123.19 210.82 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -10050,7 +10050,7 @@
 		)
 		(uuid "504d5a3b-4b3b-4b82-ab90-f0d773597955")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 110.5891 137.16 0)
+			(at 108.0491 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)

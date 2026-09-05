@@ -1196,28 +1196,6 @@
 		)
 		(uuid "0eb8f41b-9c50-4f48-a123-68d2a4f808f1")
 	)
-	(text "Book: 2.15k"
-		(exclude_from_sim no)
-		(at 103.505 38.735 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "1187ed9a-5a2a-469b-97b1-4d0bccfa3d3b")
-	)
-	(text "Book: 953"
-		(exclude_from_sim no)
-		(at 100.33 44.196 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "16672e6d-2aec-43fb-9693-1b4518a571a2")
-	)
 	(text "NP0"
 		(exclude_from_sim no)
 		(at 160.655 78.105 0)
@@ -1239,28 +1217,6 @@
 			(justify left bottom)
 		)
 		(uuid "4ae0626e-e942-4b46-a35b-7b00fc2596ad")
-	)
-	(text "Book: 1.96k"
-		(exclude_from_sim no)
-		(at 65.405 50.165 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "6beaae25-c9c5-4f69-9435-5b433f7173d6")
-	)
-	(text "Book: 1.96k"
-		(exclude_from_sim no)
-		(at 66.675 66.675 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "6cfbedda-381f-44e9-9718-32ca25d4f825")
 	)
 	(text "For LINE1M, the DC blocking cap would possibly have to be inverted (because voltage polarity would also be inverted), "
 		(exclude_from_sim no)
@@ -1294,28 +1250,6 @@
 			(justify left bottom)
 		)
 		(uuid "957d5cde-90b5-4316-b557-ca675518e5ba")
-	)
-	(text "Book: 2.15k"
-		(exclude_from_sim no)
-		(at 87.122 81.534 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "a373c877-4233-404c-9a31-f5589bd20898")
-	)
-	(text "Book: 953"
-		(exclude_from_sim no)
-		(at 100.838 67.31 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "b36de855-d01f-4e22-becf-172b97d2bf3e")
 	)
 	(text "Adapted from Self's Small Signal Audio Design Unbalanced Line Input circuit. Original had only one output, but here an inverter has been added for LINE1M"
 		(exclude_from_sim no)
@@ -1577,16 +1511,6 @@
 	)
 	(wire
 		(pts
-			(xy 82.55 45.72) (xy 86.36 45.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1aa4743d-99bf-4264-af96-33a4cdfe9eaa")
-	)
-	(wire
-		(pts
 			(xy 88.9 149.86) (xy 88.9 151.765)
 		)
 		(stroke
@@ -1607,17 +1531,7 @@
 	)
 	(wire
 		(pts
-			(xy 115.57 68.58) (xy 121.92 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "224abfc3-4ee0-443b-bfeb-639b936808ba")
-	)
-	(wire
-		(pts
-			(xy 86.36 90.17) (xy 86.36 92.71)
+			(xy 86.36 78.74) (xy 86.36 82.55)
 		)
 		(stroke
 			(width 0)
@@ -1637,7 +1551,7 @@
 	)
 	(wire
 		(pts
-			(xy 72.39 68.58) (xy 74.93 68.58)
+			(xy 77.47 68.58) (xy 86.36 68.58)
 		)
 		(stroke
 			(width 0)
@@ -1674,16 +1588,6 @@
 			(type default)
 		)
 		(uuid "2e2503b5-3beb-4829-925c-bd3d6bba5d9a")
-	)
-	(wire
-		(pts
-			(xy 86.36 82.55) (xy 86.36 80.01)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2eea8851-5a7e-40d7-a769-9d3d993433e1")
 	)
 	(wire
 		(pts
@@ -1737,7 +1641,7 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 45.72) (xy 95.25 45.72)
+			(xy 91.44 45.72) (xy 101.6 45.72)
 		)
 		(stroke
 			(width 0)
@@ -1907,17 +1811,7 @@
 	)
 	(wire
 		(pts
-			(xy 82.55 68.58) (xy 86.36 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "775b1c85-3e1b-4773-b4a9-906382352c99")
-	)
-	(wire
-		(pts
-			(xy 72.39 45.72) (xy 74.93 45.72)
+			(xy 77.47 45.72) (xy 86.36 45.72)
 		)
 		(stroke
 			(width 0)
@@ -1937,7 +1831,7 @@
 	)
 	(wire
 		(pts
-			(xy 86.36 35.56) (xy 92.71 35.56)
+			(xy 86.36 35.56) (xy 105.41 35.56)
 		)
 		(stroke
 			(width 0)
@@ -1947,7 +1841,7 @@
 	)
 	(wire
 		(pts
-			(xy 57.15 68.58) (xy 64.77 68.58)
+			(xy 58.42 68.58) (xy 69.85 68.58)
 		)
 		(stroke
 			(width 0)
@@ -1957,7 +1851,7 @@
 	)
 	(wire
 		(pts
-			(xy 102.87 45.72) (xy 107.95 45.72)
+			(xy 109.22 45.72) (xy 121.92 45.72)
 		)
 		(stroke
 			(width 0)
@@ -1997,7 +1891,7 @@
 	)
 	(wire
 		(pts
-			(xy 102.87 68.58) (xy 107.95 68.58)
+			(xy 109.22 68.58) (xy 121.92 68.58)
 		)
 		(stroke
 			(width 0)
@@ -2087,16 +1981,6 @@
 	)
 	(wire
 		(pts
-			(xy 115.57 45.72) (xy 121.92 45.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b2112d2b-4c03-4160-b4e7-7cd33b708056")
-	)
-	(wire
-		(pts
 			(xy 146.05 35.56) (xy 146.05 45.72)
 		)
 		(stroke
@@ -2177,7 +2061,7 @@
 	)
 	(wire
 		(pts
-			(xy 59.69 45.72) (xy 64.77 45.72)
+			(xy 59.69 45.72) (xy 69.85 45.72)
 		)
 		(stroke
 			(width 0)
@@ -2197,7 +2081,7 @@
 	)
 	(wire
 		(pts
-			(xy 100.33 35.56) (xy 115.57 35.56)
+			(xy 113.03 35.56) (xy 146.05 35.56)
 		)
 		(stroke
 			(width 0)
@@ -2227,7 +2111,7 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 68.58) (xy 95.25 68.58)
+			(xy 91.44 68.58) (xy 101.6 68.58)
 		)
 		(stroke
 			(width 0)
@@ -2244,16 +2128,6 @@
 			(type default)
 		)
 		(uuid "d78cea5e-a472-40f0-8703-c0295c48db8d")
-	)
-	(wire
-		(pts
-			(xy 146.05 35.56) (xy 123.19 35.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d9a16fcc-d5b2-43db-a999-0b3d14ec447c")
 	)
 	(wire
 		(pts
@@ -2387,7 +2261,7 @@
 	)
 	(wire
 		(pts
-			(xy 86.36 68.58) (xy 86.36 72.39)
+			(xy 86.36 68.58) (xy 86.36 71.12)
 		)
 		(stroke
 			(width 0)
@@ -2490,7 +2364,7 @@
 	)
 	(hierarchical_label "LEFT_LOP"
 		(shape input)
-		(at 57.15 68.58 180)
+		(at 58.42 68.58 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2994,7 +2868,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 96.52 35.56 90)
+		(at 109.22 35.56 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3003,15 +2877,15 @@
 		(fields_autoplaced yes)
 		(uuid "29c38206-e4ca-4ad4-860f-d802d2dd330b")
 		(property "Reference" "R23"
-			(at 96.52 29.845 90)
+			(at 109.22 29.21 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Value" "2k"
-			(at 96.52 32.385 90)
+		(property "Value" "2.15k"
+			(at 109.22 31.75 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3019,7 +2893,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
-			(at 96.52 37.338 90)
+			(at 109.22 37.338 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3028,7 +2902,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 96.52 35.56 0)
+			(at 109.22 35.56 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3037,7 +2911,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 96.52 35.56 0)
+			(at 109.22 35.56 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3140,74 +3014,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 78.74 45.72 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "2bee9903-c2d2-49b8-9c8a-d068ac046e1a")
-		(property "Reference" "R7"
-			(at 78.74 39.37 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "160"
-			(at 78.74 41.91 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
-			(at 78.74 47.498 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 78.74 45.72 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 78.74 45.72 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "981e083e-6523-4de6-9242-a61b84ca9bf7")
-		)
-		(pin "2"
-			(uuid "619783aa-d4a2-4275-a106-261a68b5736d")
-		)
-		(instances
-			(project ""
-				(path "/3f9d4524-898d-4f9d-8f35-fdaa8312b477/9a010784-d5ff-4f05-a908-aeaf4ea49bbb"
-					(reference "R7")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C")
 		(at 134.62 45.72 90)
 		(unit 1)
@@ -3269,74 +3075,6 @@
 			(project ""
 				(path "/3f9d4524-898d-4f9d-8f35-fdaa8312b477/9a010784-d5ff-4f05-a908-aeaf4ea49bbb"
 					(reference "C33")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 119.38 35.56 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "37624ebe-fa07-4c60-8ec9-f7330accd3dc")
-		(property "Reference" "R14"
-			(at 119.38 29.845 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "150"
-			(at 119.38 32.385 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
-			(at 119.38 37.338 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 119.38 35.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 119.38 35.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "cbae68f8-2930-4a2f-bd1e-589856462327")
-		)
-		(pin "2"
-			(uuid "e9a679d5-38bf-4f50-8e32-b38edd885ec3")
-		)
-		(instances
-			(project ""
-				(path "/3f9d4524-898d-4f9d-8f35-fdaa8312b477/9a010784-d5ff-4f05-a908-aeaf4ea49bbb"
-					(reference "R14")
 					(unit 1)
 				)
 			)
@@ -3412,7 +3150,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 86.36 92.71 0)
+		(at 86.36 82.55 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3421,7 +3159,7 @@
 		(fields_autoplaced yes)
 		(uuid "40b68649-7c99-4ae1-abc2-11859e4a4b3c")
 		(property "Reference" "#PWR0115"
-			(at 86.36 99.06 0)
+			(at 86.36 88.9 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3430,7 +3168,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 86.36 97.155 0)
+			(at 86.36 86.995 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3438,7 +3176,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 86.36 92.71 0)
+			(at 86.36 82.55 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3447,7 +3185,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 86.36 92.71 0)
+			(at 86.36 82.55 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3456,7 +3194,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name GND , ground"
-			(at 86.36 92.71 0)
+			(at 86.36 82.55 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3877,7 +3615,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 99.06 45.72 90)
+		(at 105.41 45.72 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3885,15 +3623,15 @@
 		(dnp no)
 		(uuid "67a14a3c-6ff5-4639-be70-4e07ac2af91c")
 		(property "Reference" "R12"
-			(at 99.06 48.514 90)
+			(at 105.41 48.514 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Value" "910"
-			(at 99.06 50.292 90)
+		(property "Value" "953"
+			(at 105.41 50.292 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3901,7 +3639,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
-			(at 99.06 47.498 90)
+			(at 105.41 47.498 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3910,7 +3648,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 99.06 45.72 0)
+			(at 105.41 45.72 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3919,7 +3657,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 99.06 45.72 0)
+			(at 105.41 45.72 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4366,7 +4104,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 68.58 45.72 90)
+		(at 73.66 45.72 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -4375,15 +4113,15 @@
 		(fields_autoplaced yes)
 		(uuid "898d37be-9d25-440c-aea9-864df2681454")
 		(property "Reference" "R5"
-			(at 68.58 40.005 90)
+			(at 73.66 39.37 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Value" "1.8k"
-			(at 68.58 42.545 90)
+		(property "Value" "1.96k"
+			(at 73.66 41.91 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4391,7 +4129,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
-			(at 68.58 47.498 90)
+			(at 73.66 47.498 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4400,7 +4138,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 68.58 45.72 0)
+			(at 73.66 45.72 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4409,7 +4147,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 68.58 45.72 0)
+			(at 73.66 45.72 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4520,7 +4258,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 68.58 68.58 90)
+		(at 73.66 68.58 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -4528,15 +4266,15 @@
 		(dnp no)
 		(uuid "9560f7b7-fc13-43f0-9b5e-4b1f2d99443e")
 		(property "Reference" "R6"
-			(at 68.58 71.755 90)
+			(at 73.66 71.755 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Value" "1.8k"
-			(at 68.58 73.66 90)
+		(property "Value" "1.96k"
+			(at 73.66 73.66 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4544,7 +4282,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
-			(at 68.58 70.358 90)
+			(at 73.66 70.358 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4553,7 +4291,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 68.58 68.58 0)
+			(at 73.66 68.58 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4562,7 +4300,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 68.58 68.58 0)
+			(at 73.66 68.58 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4653,7 +4391,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 86.36 86.36 180)
+		(at 86.36 74.93 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -4661,15 +4399,15 @@
 		(dnp no)
 		(uuid "9fdaa3fe-e8b3-4f79-9115-b2d94d94c3b9")
 		(property "Reference" "R29"
-			(at 90.678 84.582 0)
+			(at 90.678 73.152 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Value" "2k"
-			(at 90.678 86.614 0)
+		(property "Value" "2.15k"
+			(at 90.678 75.184 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4677,7 +4415,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
-			(at 88.138 86.36 90)
+			(at 88.138 74.93 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4686,7 +4424,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 86.36 86.36 0)
+			(at 86.36 74.93 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4695,7 +4433,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 86.36 86.36 0)
+			(at 86.36 74.93 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4941,73 +4679,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 111.76 45.72 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "b2b6cb2b-83aa-4bff-8ddb-577ddf9f8e96")
-		(property "Reference" "R24"
-			(at 111.76 48.514 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "43"
-			(at 111.76 50.546 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
-			(at 111.76 47.498 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 111.76 45.72 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 111.76 45.72 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "8651a6ca-cd43-4c08-891b-73b02ca4da65")
-		)
-		(pin "2"
-			(uuid "88370e4c-8da6-4af9-879c-7c92cb71abab")
-		)
-		(instances
-			(project "DSPPlatform"
-				(path "/3f9d4524-898d-4f9d-8f35-fdaa8312b477/9a010784-d5ff-4f05-a908-aeaf4ea49bbb"
-					(reference "R24")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Amplifier_Operational:TL072")
 		(at 185.42 68.58 0)
 		(unit 1)
@@ -5226,73 +4897,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 78.74 68.58 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "c1c26ad9-c70d-4da8-b84e-f1a640f8a843")
-		(property "Reference" "R8"
-			(at 78.74 71.12 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "160"
-			(at 78.74 73.025 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
-			(at 78.74 70.358 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 78.74 68.58 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 78.74 68.58 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "d6562448-5c25-49b2-82bd-fef1259efa02")
-		)
-		(pin "2"
-			(uuid "7ab129fc-c00c-40a7-b015-52a31425b611")
-		)
-		(instances
-			(project ""
-				(path "/3f9d4524-898d-4f9d-8f35-fdaa8312b477/9a010784-d5ff-4f05-a908-aeaf4ea49bbb"
-					(reference "R8")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Connector:Conn_01x02_Pin")
 		(at 227.33 139.7 180)
 		(unit 1)
@@ -5366,73 +4970,6 @@
 			(project "DSPPlatform"
 				(path "/3f9d4524-898d-4f9d-8f35-fdaa8312b477/9a010784-d5ff-4f05-a908-aeaf4ea49bbb"
 					(reference "J6")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 111.76 68.58 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "c969b9d2-0c98-45f6-913e-dfddf171c970")
-		(property "Reference" "R25"
-			(at 111.76 71.374 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "43"
-			(at 111.76 73.406 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
-			(at 111.76 70.358 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 111.76 68.58 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 111.76 68.58 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "170b6f00-9c97-47f6-91fd-df930f490502")
-		)
-		(pin "2"
-			(uuid "d68c4133-f473-4860-8abd-5268a516ea6c")
-		)
-		(instances
-			(project "DSPPlatform"
-				(path "/3f9d4524-898d-4f9d-8f35-fdaa8312b477/9a010784-d5ff-4f05-a908-aeaf4ea49bbb"
-					(reference "R25")
 					(unit 1)
 				)
 			)
@@ -5988,7 +5525,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 99.06 68.58 90)
+		(at 105.41 68.58 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -5996,15 +5533,15 @@
 		(dnp no)
 		(uuid "ecf15771-0b51-4757-a43b-81bcb58c6edd")
 		(property "Reference" "R13"
-			(at 99.06 71.374 90)
+			(at 105.41 71.374 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Value" "910"
-			(at 99.06 73.152 90)
+		(property "Value" "953"
+			(at 105.41 73.152 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6012,7 +5549,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
-			(at 99.06 70.358 90)
+			(at 105.41 70.358 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6021,7 +5558,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 99.06 68.58 0)
+			(at 105.41 68.58 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6030,7 +5567,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 99.06 68.58 0)
+			(at 105.41 68.58 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6048,73 +5585,6 @@
 			(project "DSPPlatform"
 				(path "/3f9d4524-898d-4f9d-8f35-fdaa8312b477/9a010784-d5ff-4f05-a908-aeaf4ea49bbb"
 					(reference "R13")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 86.36 76.2 180)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "f1158493-5975-452c-add3-41e5c87a9fcc")
-		(property "Reference" "R30"
-			(at 90.678 74.422 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "150"
-			(at 90.678 76.454 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
-			(at 88.138 76.2 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 86.36 76.2 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 86.36 76.2 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "c9c473d9-a6ab-4c2c-8b0c-99187826948f")
-		)
-		(pin "2"
-			(uuid "d2b02f1d-27c1-4cb5-8955-6aa3fd0a1d9a")
-		)
-		(instances
-			(project "DSPPlatform"
-				(path "/3f9d4524-898d-4f9d-8f35-fdaa8312b477/9a010784-d5ff-4f05-a908-aeaf4ea49bbb"
-					(reference "R30")
 					(unit 1)
 				)
 			)

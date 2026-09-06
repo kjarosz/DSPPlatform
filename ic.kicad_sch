@@ -12868,7 +12868,7 @@
 				(hide yes)
 			)
 		)
-		(property "JLCPCB Part #" "C1691"
+		(property "JLCPCB Part #" "C76614"
 			(at 342.9 102.87 0)
 			(effects
 				(font
@@ -12877,7 +12877,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "CL10A106MQ8NNNC"
+		(property "MPN" "C1608X5R1E106MT000E"
 			(at 342.9 102.87 0)
 			(effects
 				(font
@@ -15704,7 +15704,7 @@
 				(hide yes)
 			)
 		)
-		(property "JLCPCB Part #" "C1691"
+		(property "JLCPCB Part #" "C76614"
 			(at 160.02 62.23 0)
 			(effects
 				(font
@@ -15713,7 +15713,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "CL10A106MQ8NNNC"
+		(property "MPN" "C1608X5R1E106MT000E"
 			(at 160.02 62.23 0)
 			(effects
 				(font

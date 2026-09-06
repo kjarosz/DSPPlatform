@@ -2923,7 +2923,7 @@
 				(hide yes)
 			)
 		)
-		(property "JLCPCB Part #" "C178406"
+		(property "JLCPCB Part #" "C88793"
 			(at 96.52 158.75 90)
 			(effects
 				(font
@@ -2932,7 +2932,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "ECA2AHG470"
+		(property "MPN" "200PX47MEFC10X20"
 			(at 96.52 158.75 90)
 			(effects
 				(font
@@ -3259,7 +3259,7 @@
 				(hide yes)
 			)
 		)
-		(property "JLCPCB Part #" "C178406"
+		(property "JLCPCB Part #" "C88793"
 			(at 96.52 139.7 90)
 			(effects
 				(font
@@ -3268,7 +3268,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "ECA2AHG470"
+		(property "MPN" "200PX47MEFC10X20"
 			(at 96.52 139.7 90)
 			(effects
 				(font
@@ -3733,7 +3733,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:C_Rect_L7.0mm_W2.5mm_P5.00mm"
+		(property "Footprint" "Capacitor_THT:C_Radial_D16.0mm_H25.0mm_P7.50mm"
 			(at 208.28 67.6148 0)
 			(effects
 				(font
@@ -3760,7 +3760,7 @@
 				(hide yes)
 			)
 		)
-		(property "JLCPCB Part #" "C15523"
+		(property "JLCPCB Part #" "C1589620"
 			(at 204.47 68.58 90)
 			(effects
 				(font
@@ -3769,7 +3769,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "B32529C1104J289"
+		(property "MPN" "UVP2A101MHD"
 			(at 204.47 68.58 90)
 			(effects
 				(font
@@ -5005,7 +5005,7 @@
 				(hide yes)
 			)
 		)
-		(property "JLCPCB Part #" "C105905"
+		(property "JLCPCB Part #" "C178417"
 			(at 157.48 73.66 0)
 			(effects
 				(font
@@ -5014,7 +5014,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "C0603N222J050T"
+		(property "MPN" "ECHU1C222GX5"
 			(at 157.48 73.66 0)
 			(effects
 				(font
@@ -5879,7 +5879,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:C_Rect_L7.0mm_W2.5mm_P5.00mm"
+		(property "Footprint" "Capacitor_THT:C_Radial_D16.0mm_H25.0mm_P7.50mm"
 			(at 184.15 136.1948 0)
 			(effects
 				(font
@@ -5906,7 +5906,7 @@
 				(hide yes)
 			)
 		)
-		(property "JLCPCB Part #" "C15523"
+		(property "JLCPCB Part #" "C1589620"
 			(at 180.34 137.16 90)
 			(effects
 				(font
@@ -5915,7 +5915,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "B32529C1104J289"
+		(property "MPN" "UVP2A101MHD"
 			(at 180.34 137.16 90)
 			(effects
 				(font

@@ -2494,6 +2494,24 @@
 				(hide yes)
 			)
 		)
+		(property "JLCPCB Part #" "C22961"
+			(at 187.96 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "0603WAF2203T5E"
+			(at 187.96 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "a3962d6c-9ae8-40e0-9815-ceb85a8545b1")
 		)
@@ -2527,7 +2545,7 @@
 				)
 			)
 		)
-		(property "Value" "TL072"
+		(property "Value" "TL072IDR"
 			(at 132.08 60.96 0)
 			(effects
 				(font
@@ -2554,6 +2572,24 @@
 			)
 		)
 		(property "Description" "Dual Low-Noise JFET-Input Operational Amplifiers, DIP-8/SOIC-8"
+			(at 129.54 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Part #" "C6962"
+			(at 129.54 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "TL072IDR"
 			(at 129.54 66.04 0)
 			(effects
 				(font
@@ -2641,6 +2677,24 @@
 		)
 		(property "Description" "Resistor"
 			(at 220.98 68.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Part #" "C25254"
+			(at 220.98 68.58 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "0603WAJ0680T5E"
+			(at 220.98 68.58 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2784,6 +2838,24 @@
 				(hide yes)
 			)
 		)
+		(property "JLCPCB Part #" "C569763"
+			(at 199.39 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "ECHU1C101JX5"
+			(at 199.39 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "ab28246e-01eb-4eee-99f0-60b447d79554")
 		)
@@ -2824,7 +2896,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+		(property "Footprint" "Capacitor_THT:CP_Radial_D10.0mm_P5.00mm"
 			(at 100.33 157.7848 0)
 			(effects
 				(font
@@ -2844,6 +2916,24 @@
 		)
 		(property "Description" "Polarized capacitor"
 			(at 96.52 158.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Part #" "C178406"
+			(at 96.52 158.75 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "ECA2AHG470"
+			(at 96.52 158.75 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2919,6 +3009,24 @@
 				(hide yes)
 			)
 		)
+		(property "JLCPCB Part #" "C176135"
+			(at 109.22 35.56 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "QR0603F2K15P05Z"
+			(at 109.22 35.56 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "be004f8c-2480-48f5-8872-db67d1c6e6bd")
 		)
@@ -2941,7 +3049,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "2a4b23ff-3204-49c8-84ea-23252085ceb4")
 		(property "Reference" "J5"
@@ -3065,6 +3173,24 @@
 				(hide yes)
 			)
 		)
+		(property "JLCPCB Part #" "C152906"
+			(at 134.62 45.72 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "0603N391J500CT"
+			(at 134.62 45.72 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "503c42bc-a344-4ec2-a238-ddbc3a927453")
 		)
@@ -3106,7 +3232,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+		(property "Footprint" "Capacitor_THT:CP_Radial_D10.0mm_P5.00mm"
 			(at 100.33 138.7348 0)
 			(effects
 				(font
@@ -3126,6 +3252,24 @@
 		)
 		(property "Description" "Polarized capacitor"
 			(at 96.52 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Part #" "C178406"
+			(at 96.52 139.7 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "ECA2AHG470"
+			(at 96.52 139.7 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3464,6 +3608,24 @@
 				(hide yes)
 			)
 		)
+		(property "JLCPCB Part #" "C22775"
+			(at 206.375 137.16 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "0603WAF1000T5E"
+			(at 206.375 137.16 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "5071b73c-4aac-4e02-9e8c-5fe55972adfc")
 		)
@@ -3571,7 +3733,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+		(property "Footprint" "Capacitor_THT:C_Rect_L7.0mm_W2.5mm_P5.00mm"
 			(at 208.28 67.6148 0)
 			(effects
 				(font
@@ -3591,6 +3753,24 @@
 		)
 		(property "Description" "Unpolarized capacitor"
 			(at 204.47 68.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Part #" "C15523"
+			(at 204.47 68.58 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "B32529C1104J289"
+			(at 204.47 68.58 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3658,6 +3838,24 @@
 		)
 		(property "Description" "Resistor"
 			(at 105.41 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Part #" "C93622"
+			(at 105.41 45.72 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "0603WAF9530T5E"
+			(at 105.41 45.72 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3765,7 +3963,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "TL072"
+		(property "Value" "TL072IDR"
 			(at 127.635 67.945 0)
 			(effects
 				(font
@@ -3794,6 +3992,24 @@
 			)
 		)
 		(property "Description" "Dual Low-Noise JFET-Input Operational Amplifiers, DIP-8/SOIC-8"
+			(at 129.54 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Part #" "C6962"
+			(at 129.54 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "TL072IDR"
 			(at 129.54 66.04 0)
 			(effects
 				(font
@@ -4020,6 +4236,24 @@
 				(hide yes)
 			)
 		)
+		(property "JLCPCB Part #" "C106246"
+			(at 91.44 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CC0603JRNPO9BN102"
+			(at 91.44 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "102b040c-ff04-4709-b8e7-55dce0ca25f1")
 		)
@@ -4080,6 +4314,24 @@
 		)
 		(property "Description" "Resistor"
 			(at 134.62 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Part #" "C21190"
+			(at 134.62 139.7 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "0603WAF1001T5E"
+			(at 134.62 139.7 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4155,6 +4407,24 @@
 				(hide yes)
 			)
 		)
+		(property "JLCPCB Part #" "C22854"
+			(at 73.66 45.72 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "0603WAF1961T5E"
+			(at 73.66 45.72 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "7b940ce6-61e6-488f-ad07-2330059fe07e")
 		)
@@ -4188,7 +4458,7 @@
 				)
 			)
 		)
-		(property "Value" "TL072"
+		(property "Value" "TL072IDR"
 			(at 111.125 122.555 0)
 			(effects
 				(font
@@ -4215,6 +4485,24 @@
 			)
 		)
 		(property "Description" "Dual Low-Noise JFET-Input Operational Amplifiers, DIP-8/SOIC-8"
+			(at 113.665 126.365 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Part #" "C6962"
+			(at 113.665 126.365 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "TL072IDR"
 			(at 113.665 126.365 0)
 			(effects
 				(font
@@ -4301,6 +4589,24 @@
 		)
 		(property "Description" "Resistor"
 			(at 73.66 68.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Part #" "C22854"
+			(at 73.66 68.58 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "0603WAF1961T5E"
+			(at 73.66 68.58 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4441,6 +4747,24 @@
 				(hide yes)
 			)
 		)
+		(property "JLCPCB Part #" "C176135"
+			(at 86.36 74.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "QR0603F2K15P05Z"
+			(at 86.36 74.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "19e1da3f-d3fd-4131-9998-cddb7b163324")
 		)
@@ -4540,7 +4864,7 @@
 				)
 			)
 		)
-		(property "Value" "TL072"
+		(property "Value" "TL072IDR"
 			(at 163.83 133.35 0)
 			(effects
 				(font
@@ -4567,6 +4891,24 @@
 			)
 		)
 		(property "Description" "Dual Low-Noise JFET-Input Operational Amplifiers, DIP-8/SOIC-8"
+			(at 154.94 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Part #" "C6962"
+			(at 154.94 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "TL072IDR"
 			(at 154.94 139.7 0)
 			(effects
 				(font
@@ -4663,6 +5005,24 @@
 				(hide yes)
 			)
 		)
+		(property "JLCPCB Part #" "C105905"
+			(at 157.48 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "C0603N222J050T"
+			(at 157.48 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "d92661cb-fb2b-475f-a308-8aed84767ff0")
 		)
@@ -4696,7 +5056,7 @@
 				)
 			)
 		)
-		(property "Value" "TL072"
+		(property "Value" "TL072IDR"
 			(at 185.42 60.96 0)
 			(effects
 				(font
@@ -4723,6 +5083,24 @@
 			)
 		)
 		(property "Description" "Dual Low-Noise JFET-Input Operational Amplifiers, DIP-8/SOIC-8"
+			(at 185.42 68.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Part #" "C6962"
+			(at 185.42 68.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "TL072IDR"
 			(at 185.42 68.58 0)
 			(effects
 				(font
@@ -4903,7 +5281,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "c2048cd0-54b6-48a7-8941-c514935601fa")
 		(property "Reference" "J6"
@@ -5030,6 +5408,24 @@
 				(hide yes)
 			)
 		)
+		(property "JLCPCB Part #" "C14675"
+			(at 172.085 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "RC0603FR-07100KL"
+			(at 172.085 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "d9f30cf5-c343-4b6d-a049-c3c73cc4ef4d")
 		)
@@ -5100,6 +5496,24 @@
 				(hide yes)
 			)
 		)
+		(property "JLCPCB Part #" "C31850"
+			(at 211.455 76.835 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "0603WAF2202T5E"
+			(at 211.455 76.835 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "caf17a1c-79e3-461b-80e7-af0cfc06921b")
 		)
@@ -5160,6 +5574,24 @@
 		)
 		(property "Description" "Resistor"
 			(at 113.03 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Part #" "C21190"
+			(at 113.03 139.7 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "0603WAF1001T5E"
+			(at 113.03 139.7 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5301,6 +5733,24 @@
 				(hide yes)
 			)
 		)
+		(property "JLCPCB Part #" "C23204"
+			(at 152.4 66.04 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "0603WAF5600T5E"
+			(at 152.4 66.04 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "f2ebe2b1-4e23-4fee-addc-e39021ca86f6")
 		)
@@ -5370,6 +5820,24 @@
 				(hide yes)
 			)
 		)
+		(property "JLCPCB Part #" "C152906"
+			(at 121.92 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "0603N391J500CT"
+			(at 121.92 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "1204c164-c271-4ccc-a109-2568c0ef22d5")
 		)
@@ -5411,7 +5879,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+		(property "Footprint" "Capacitor_THT:C_Rect_L7.0mm_W2.5mm_P5.00mm"
 			(at 184.15 136.1948 0)
 			(effects
 				(font
@@ -5431,6 +5899,24 @@
 		)
 		(property "Description" "Unpolarized capacitor"
 			(at 180.34 137.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Part #" "C15523"
+			(at 180.34 137.16 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "B32529C1104J289"
+			(at 180.34 137.16 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5508,6 +5994,24 @@
 				(hide yes)
 			)
 		)
+		(property "JLCPCB Part #" "C31850"
+			(at 88.9 165.735 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "0603WAF2202T5E"
+			(at 88.9 165.735 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "096d1c58-538c-4c8f-bb5e-c14cd4ca721d")
 		)
@@ -5568,6 +6072,24 @@
 		)
 		(property "Description" "Resistor"
 			(at 105.41 68.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Part #" "C93622"
+			(at 105.41 68.58 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "0603WAF9530T5E"
+			(at 105.41 68.58 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5637,6 +6159,24 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 88.9 146.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Part #" "C31850"
+			(at 88.9 146.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "0603WAF2202T5E"
 			(at 88.9 146.05 0)
 			(effects
 				(font
@@ -5747,7 +6287,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "TL072"
+		(property "Value" "TL072IDR"
 			(at 158.115 139.7001 0)
 			(effects
 				(font
@@ -5775,6 +6315,24 @@
 			)
 		)
 		(property "Description" "Dual Low-Noise JFET-Input Operational Amplifiers, DIP-8/SOIC-8"
+			(at 154.94 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Part #" "C6962"
+			(at 154.94 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "TL072IDR"
 			(at 154.94 139.7 0)
 			(effects
 				(font
@@ -5929,6 +6487,24 @@
 		)
 		(property "Description" "Unpolarized capacitor"
 			(at 86.614 54.356 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Part #" "C106246"
+			(at 91.44 52.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CC0603JRNPO9BN102"
+			(at 91.44 52.07 0)
 			(effects
 				(font
 					(size 1.27 1.27)

@@ -2069,6 +2069,12 @@
 		(uuid "96a0cd0d-5740-4c37-8cba-82c7cd06e984")
 	)
 	(junction
+		(at 204.47 63.5)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "af5a1d1f-46b5-4a90-9004-5edbd90acc17")
+	)
+	(junction
 		(at 43.18 88.9)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2154,6 +2160,16 @@
 	)
 	(wire
 		(pts
+			(xy 204.47 63.5) (xy 204.47 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "172b0ebd-2e52-4fa5-8c07-fd880ce10b04")
+	)
+	(wire
+		(pts
 			(xy 125.73 125.73) (xy 125.73 135.89)
 		)
 		(stroke
@@ -2174,7 +2190,7 @@
 	)
 	(wire
 		(pts
-			(xy 196.85 63.5) (xy 212.09 63.5)
+			(xy 196.85 63.5) (xy 204.47 63.5)
 		)
 		(stroke
 			(width 0)
@@ -2481,6 +2497,16 @@
 			(type default)
 		)
 		(uuid "84c0fa71-9e2f-4d6f-ba7f-561f7bcf0bb6")
+	)
+	(wire
+		(pts
+			(xy 204.47 63.5) (xy 212.09 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "88634071-c8a0-4b7a-bf0d-cfbdeceff0dc")
 	)
 	(wire
 		(pts
@@ -4192,6 +4218,72 @@
 			(project "DSPPlatform"
 				(path "/3f9d4524-898d-4f9d-8f35-fdaa8312b477/a4903a6d-3e7a-4c44-aec9-2a339869829c"
 					(reference "H4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 204.47 64.77 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a7a814ac-541b-404f-883e-6f37d11ed3ae")
+		(property "Reference" "#PWR015"
+			(at 204.47 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 204.47 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 204.47 64.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 204.47 64.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name GND , ground"
+			(at 204.47 64.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "96146aa9-6151-4e51-b98f-ea067a23ed68")
+		)
+		(instances
+			(project "DSPPlatform"
+				(path "/3f9d4524-898d-4f9d-8f35-fdaa8312b477/a4903a6d-3e7a-4c44-aec9-2a339869829c"
+					(reference "#PWR015")
 					(unit 1)
 				)
 			)

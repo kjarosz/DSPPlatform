@@ -15894,7 +15894,7 @@
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor handsolder")
 		(property "Reference" "R19"
-			(at 0.25 -1.5 0)
+			(at -3.04 0 0)
 			(layer "F.SilkS")
 			(uuid "948a4971-f1c5-4e6f-86b0-daabe52de175")
 			(effects
